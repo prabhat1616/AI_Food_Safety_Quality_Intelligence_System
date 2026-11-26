@@ -1,1 +1,1 @@
-# AI_Food_Safety_Quality_Intelligence_System
+# AI-Food-Safety-Quality-Intelligence-System
